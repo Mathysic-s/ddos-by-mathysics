@@ -187,7 +187,7 @@ class Application(Funcs):
         self.titleftarget = Label(self.frame_target, text="Target", fg="#C9C9C9", bg="#954A4A", font=("arial",12, "bold"))
         self.titleftarget.place(relx="0.4",rely="0.02")
 
-        # Label e Entry do IPAddr
+        # Label e Entry do IPAddr.
 
         self.lb_ipaddr = Label(self.frame_target, text="IP Addr:",bg="#954A4A",fg="black", font=("arial", 10, "bold"))
         self.lb_ipaddr.place(relx="0.01", rely="0.3")
